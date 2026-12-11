@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title_projects">مشاريع</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpeg">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="owo.css?v=16">
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+  <script src="shared.js?v=16" defer></script>
+  <script src="uwu.js" defer></script>
+</head>
+
+<body>
+  <div id="custom-cursor">
+    <img src="aaa/mou.gif" alt="">
+  </div>
+
+  <canvas id="bg-canvas"></canvas>
+  <div id="creature-layer"></div>
+
+
+  <header class="main-header">
+    <div class="header-right">
+      <div class="lang-wrapper">
+        <button class="lang-btn">✦</button>
+        <div class="lang-dropdown">
+          <div class="lang-item" data-lang="jp" style="background-image:url('jp.jpg')"><img src="aaa/Sho.gif"><span>日本語</span></div>
+          <div class="lang-item" data-lang="es" style="background-image:url('es.jpg')"><img src="aaa/Cho.gif"><span>Español</span></div>
+          <div class="lang-item" data-lang="ru" style="background-image:url('ru.jpg')"><img src="aaa/jam.gif"><span>Русский</span></div>
+          <div class="lang-item" data-lang="de" style="background-image:url('de.jpg')"><img src="aaa/Aca.gif"><span>Deutsch</span></div>
+          <div class="lang-item" data-lang="ar" style="background-image:url('ar.jpg')"><img src="aaa/lam.gif"><span>العربية</span></div>
+          <div class="lang-item" data-lang="gr" style="background-image:url('gr.jpg')"><img src="aaa/Eyo.gif"><span>Ελληνικά</span></div>
+          <div class="lang-item" data-lang="cn" style="background-image:url('cn.jpg')"><img src="aaa/Li.gif"><span>中文</span></div>
+        </div>
+      </div>
+      <a href="https://linktr.ee/leunever" target="_blank" class="linktree-btn"> Linktree</a>
+    </div>
+  </header>
+
+  <div id="tsparticles"></div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <div class="sidebar" id="sidebar">
+    <div class="close-btn" onclick="toggleMenu()">✕</div>
+    <img class="side-art side-art-top" src="aaa/side-top.png" alt="">
+    <img class="side-art side-art-char" src="aaa/side-char.png" alt="" onerror="this.remove()">
+    <div class="moon-strip"></div>
+    <nav class="side-panel">
+      <div class="side-grid">
+        <a class="side-item" href="index.html"><span class="ring"><b>⌂</b><img src="aaa/ico-home.png" alt="" onerror="this.remove()"></span><span class="lbl" data-i18n="nav_home">رئيسية</span></a>
+        <a class="side-item" href="pro.html"><span class="ring"><b>✦</b><img src="aaa/ico-pro.png" alt="" onerror="this.remove()"></span><span class="lbl" data-i18n="nav_projects">مشاريع</span></a>
+        <a class="side-item" href="book.html"><span class="ring"><b>❡</b><img src="aaa/ico-book.png" alt="" onerror="this.remove()"></span><span class="lbl" data-i18n="nav_books">كتب</span></a>
+        <a class="side-item" href=""><span class="ring"><b>☾</b><img src="aaa/ico-yoru.png" alt="" onerror="this.remove()"></span><span class="lbl" data-i18n="nav_yoru">دجى الازل</span></a>
+      </div>
+      <div class="side-divider"></div>
+      <div class="side-grid"><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span><span class="side-item is-empty"><span class="ring"></span><span class="lbl" data-i18n="side_empty">...</span></span></div>
+    </nav>
+
+  </div>
+
+  <div class="sections">
+
+    <div class="section">
+      <div class="text">
+        <h2 data-i18n="project1_name">لاميا</h2>
+        <p data-i18n="project1_desc">...</p>
+        <div class="buttons">
+          <a href="#"> Windows</a>
+          <a href="#"> Mac</a>
+          <a href="#"> Linux</a>
+        </div>
+      </div>
+      <div class="image">
+        <img src="aaa/Whno.gif" alt="صورة المشروع الأول">
+      </div>
+    </div>
+
+    <div class="section reverse">
+      <div class="text">
+        <h2 data-i18n="project2_name">موركس</h2>
+        <p data-i18n="project2_desc">...</p>
+        <div class="buttons">
+          <a href="#">Windows</a>
+          <a href="#">Mac</a>
+          <a href="#">Linux</a>
+        </div>
+      </div>
+      <div class="image">
+        <img src="aaa/Whno.gif" alt="صورة المشروع الثاني">
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="text">
+        <h2 data-i18n="project3_name">هنتر يوراي</h2>
+        <p data-i18n="project3_desc">...</p>
+        <div class="buttons">
+          <a href="#">Windows</a>
+          <a href="#">Mac</a>
+          <a href="#">Linux</a>
+        </div>
+      </div>
+      <div class="image">
+        <img src="aaa/Whno.gif" alt="صورة المشروع الثالث">
+      </div>
+    </div>
+
+<div class="section reverse">
+      <div class="text">
+        <h2 data-i18n="project4_name">ارسيدا</h2>
+        <p data-i18n="project4_desc">...</p>
+        <div class="buttons">
+          <a href="#">Windows</a>
+          <a href="#">Mac</a>
+          <a href="#">Linux</a>
+        </div>
+      </div>
+      <div class="image">
+        <img src="aaa/Whno.gif" alt="صورة المشروع الرابع">
+      </div>
+    </div>
+
+    
+  </div>
+<footer class="site-footer">
+    © Leunever
+  </footer>
+
+</body>
+</html>
